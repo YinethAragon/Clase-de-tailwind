@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modulo 3</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <nav class="bg-blue-300 p-4 text-black">
+  <div class="flex justify-between items-center">
+    <h1 class="text-xl font-bold">Menú</h1>
+    <button id="menu-btn" class="md:hidden">☰</button>
+    <ul id="menu" class="hidden md:flex gap-4">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<script>
+  document.getElementById("menu-btn").addEventListener("click", () => {
+    document.getElementById("menu").classList.toggle("hidden");
+  });
+</script>
+ 
+
+<section class="bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg p-10 text-white text-center">
+  <h2 class="text-3xl font-bold">Sección con gradiente</h2>
+</section>
+  
+<div class="animate-bounce bg-pink-400 p-4 text-black text-center rounded">
+  Animacion
+</div>
+
+
+</body>
+</html>
